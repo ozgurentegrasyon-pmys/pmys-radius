@@ -292,7 +292,9 @@ def refresh(force=False):
                 and PROCESS is not None
                 and PROCESS.poll() is None
             ):
+                ERROR = ""
                 return
+            LAST_SIGNATURE = None
             render(clients, certificates)
             checked = subprocess.run(
                 ["freeradius", "-XC"], capture_output=True, text=True, timeout=20
