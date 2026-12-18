@@ -2,6 +2,8 @@
 
 PMYS Ağ Erişim Kontrolü modülünün FreeRADIUS hizmetidir. İstemci sertifikasını AEKS kayıtlarıyla doğrular ve cihazın rolüne göre VLAN ataması yapar.
 
+[PMYS 0.1.8](https://github.com/ozgurentegrasyon-pmys/pmys/tree/v0.1.8) · [Docker Hub](https://hub.docker.com/r/cserma/pmys-radius/tags?name=0.1.8)
+
 ## Derleme
 
 ```sh
